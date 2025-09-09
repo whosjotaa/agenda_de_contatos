@@ -1,0 +1,96 @@
+body {
+    background: #000000;
+    
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #ad0000;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    padding: 32px;
+}
+
+header h1 {
+    color: #fff;
+    font-size: 2.2rem;
+    margin-bottom: 24px;
+    text-align: center;
+    font-weight: 700;
+}
+
+form {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 32px;
+}
+
+form input {
+    flex: 1;
+    padding: 10px 14px;
+    border: 2px solid #300000;
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+form input:focus {
+    border-color: #ad0000;
+}
+
+form button {
+    background: #1a1a1a;
+    color: #ffff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 18px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+form button:hover {
+    background: red;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+}
+
+table th {
+    background: #1a1a1a;
+    color: #fff;
+    font-size: 1.1rem;
+    padding: 12px;
+    border-radius: 6px 6px 0 0;
+}
+
+table td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    font-size: 1rem;
+}
+
+tfoot td {
+    background: #3b0000;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 0 0 6px 6px;
+    padding: 12px;
+}
+
+tbody {
+    background-color: #720000;
+}
+tbody td {
+    color: rgb(255, 255, 255);
+}
